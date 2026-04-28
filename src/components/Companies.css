@@ -1,0 +1,30 @@
+.companies-section {
+  width: 100%;
+  background-color: #f4f4f4; /* light gray background */
+  padding: 40px 0;
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.companies-container {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-m);
+  padding: 0 var(--space-m);
+  flex-wrap: wrap;
+}
+
+.company-logo {
+  flex: 1;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #888888;
+  border: 1px dashed transparent; 
+  background-color: transparent;
+}

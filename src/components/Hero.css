@@ -1,0 +1,256 @@
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+  margin-top: 20px;
+}
+
+@media (min-width: 1024px) {
+  .hero-section {
+    flex-direction: row;
+    gap: 60px;
+  }
+}
+
+.hero-left {
+  flex: 1.2;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Left Side Styling */
+.hero-title {
+  font-size: var(--fs-h1);
+  line-height: 1.1;
+  font-weight: 500;
+  color: var(--color-black);
+  margin-bottom: var(--space-m);
+  letter-spacing: -0.03em;
+}
+
+.hero-title span {
+  font-weight: 500;
+}
+
+.highlight-wrapper {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--color-highlight-green);
+  padding: 5px 25px;
+  border-radius: 50px;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.highlighted-text {
+  color: var(--color-black);
+}
+
+.black-circle {
+  width: 40px;
+  height: 40px;
+  background-color: var(--color-black);
+  border-radius: 50%;
+  display: inline-block;
+  /* There is a white stroke / double circle effect in the image */
+  box-shadow: 10px 0 0 white, 12px 0 0 black; 
+}
+
+.hero-subtitle {
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: var(--color-text);
+  max-width: 100%;
+  margin-bottom: var(--space-l);
+}
+
+@media (min-width: 768px) {
+  .hero-subtitle {
+    max-width: 80%;
+  }
+}
+
+.guide-card {
+  background-color: var(--color-yellow-bg);
+  padding: 40px;
+  border-radius: 24px;
+  /* creating the tab effect on the right using clip-path or simple border-radius */
+  border-radius: 24px 60px 24px 24px;
+  max-width: 90%;
+}
+
+.guide-card h3 {
+  font-size: 20px;
+  color: var(--color-black);
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.guide-card p {
+  font-size: 15px;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+/* Right Side Styling */
+.lead-form-card {
+  border: 12px solid var(--color-yellow-border);
+  border-radius: 30px;
+  padding: 30px;
+  background-color: white;
+}
+
+.lead-form-card h3 {
+  font-size: 18px;
+  color: #1a365d; /* Dark blue/black */
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-group.half {
+  flex: 1;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  color: #7a8b9a;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #cbd5e1;
+}
+
+.form-submit-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.btn-submit {
+  background-color: var(--color-green);
+  color: var(--color-black);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 24px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+}
+
+.stats-row {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (min-width: 480px) {
+  .stats-row {
+    flex-direction: row;
+  }
+}
+
+.stats-card {
+  flex: 1;
+  padding: 30px;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.green-card {
+  background-color: var(--color-bg-green);
+  /* Optional: subtle dotted background */
+  background-image: radial-gradient(#8fdfb5 2px, transparent 2px);
+  background-size: 10px 10px;
+}
+
+.green-card h2 {
+  font-size: 42px;
+  font-weight: 400;
+  color: var(--color-black);
+  margin-bottom: 10px;
+}
+
+.green-card p {
+  font-size: 14px;
+  color: var(--color-black);
+  line-height: 1.4;
+}
+
+.black-card {
+  background-color: var(--color-black);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* create the wavy shapes in background of black card */
+.black-card::before {
+  content: '';
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.05);
+}
+
+.black-card::after {
+  content: '';
+  position: absolute;
+  bottom: -30px;
+  left: 20px;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.05);
+}
+
+.stars {
+  font-size: 24px;
+  color: white;
+  margin-bottom: 15px;
+  letter-spacing: 5px;
+}
+
+.black-card p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.3;
+}

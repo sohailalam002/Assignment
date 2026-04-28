@@ -1,0 +1,197 @@
+.templates-section {
+  width: 100%;
+  padding: 40px 0;
+}
+
+.templates-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+@media (min-width: 1024px) {
+  .templates-grid {
+    grid-template-columns: 1fr 1.6fr;
+  }
+}
+
+/* --- Left Column --- */
+.templates-left {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+}
+
+.templates-left h2 {
+  font-size: var(--fs-h2);
+  line-height: 1.1;
+  font-weight: 500;
+  color: var(--color-black);
+  letter-spacing: -0.02em;
+}
+
+.category-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.pill-btn {
+  background: transparent;
+  border: 1px solid #555;
+  color: var(--color-black);
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pill-btn:hover {
+  background: var(--color-black);
+  color: white;
+}
+
+/* --- Right Column --- */
+.templates-right {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+@media (min-width: 768px) {
+  .templates-right {
+    flex-direction: row;
+  }
+}
+
+.template-card {
+  background-color: white;
+  border-radius: 30px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+  padding: 15px;
+}
+
+.card-mockup-area {
+  background-color: transparent;
+  border-radius: 20px;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+/* The abstract gray shape */
+.mockup-shape {
+  background-color: #dcdcdc; /* Light gray */
+  width: 90%;
+  height: 90%;
+  position: relative;
+  border-radius: 30px;
+  border-top-left-radius: 5px; /* creating the notch effect */
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* simulating the little top-left fold */
+.mockup-shape::before {
+  content: '';
+  position: absolute;
+  top: -15px;
+  left: 20px;
+  width: 30px;
+  height: 30px;
+  background-color: #dcdcdc;
+  border-radius: 10px;
+  z-index: -1;
+}
+
+/* simulating the bottom-right cutout */
+.mockup-shape::after {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  right: 40px;
+  width: 50px;
+  height: 30px;
+  background-color: white;
+  border-radius: 20px 20px 0 0;
+}
+
+/* Chat bubbles inside mockup */
+.mockup-bubble {
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 11px;
+  line-height: 1.4;
+  font-weight: 500;
+  max-width: 90%;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  z-index: 2;
+}
+
+.white-bg {
+  background-color: white;
+  color: var(--color-black);
+  align-self: flex-start;
+}
+
+.green-bg {
+  background-color: var(--color-green);
+  color: var(--color-black);
+  align-self: flex-end;
+}
+
+/* Card Info */
+.card-info {
+  padding: 10px 15px 15px 15px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-info h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-black);
+  margin-bottom: 10px;
+}
+
+.card-info p {
+  font-size: 14px;
+  color: var(--color-text-light);
+  line-height: 1.5;
+  margin-bottom: 25px;
+  flex: 1;
+}
+
+.btn-try-black {
+  background-color: #111;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+  transition: transform 0.2s;
+}
+
+.btn-try-black:hover {
+  transform: translateY(-2px);
+}

@@ -1,0 +1,284 @@
+.redefining-section {
+  width: 100%;
+}
+
+.redefining-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+@media (min-width: 1024px) {
+  .redefining-grid {
+    grid-template-columns: 1fr 1.8fr;
+  }
+}
+
+/* --- Left Column --- */
+.redefining-col-left {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.intro-card-gray {
+  background-color: #f2f4f7;
+  padding: 40px;
+  border-radius: 24px;
+}
+
+.intro-card-gray p {
+  font-size: 15px;
+  color: var(--color-text);
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.btn-get-started {
+  background-color: #111;
+  color: #fff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: transform 0.2s;
+}
+
+.btn-get-started:hover {
+  transform: translateY(-2px);
+}
+
+.steps-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.step-item {
+  padding: 25px 30px;
+  border-radius: 16px;
+}
+
+.step-item.active-step {
+  background-color: var(--color-yellow-bg);
+}
+
+.step-item h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-black);
+  margin-bottom: 12px;
+}
+
+.step-item p {
+  font-size: 15px;
+  color: var(--color-text-light); /* Lighter gray for inactive */
+  line-height: 1.5;
+}
+
+.step-item.active-step p {
+  color: var(--color-text); /* Darker gray for active */
+}
+
+/* --- Right Column --- */
+.redefining-col-right {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.redefining-header h2 {
+  font-size: var(--fs-h2);
+  line-height: 1.2;
+  font-weight: 500;
+  color: var(--color-black);
+  letter-spacing: -0.02em;
+}
+
+.highlight-green {
+  background-color: #bbf3d6; /* Light green */
+  padding: 0 15px;
+  border-radius: 12px;
+  display: inline-block;
+  line-height: 1.1;
+}
+
+.btn-eye-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 110px;
+  height: 50px;
+  border-radius: 40px;
+  border: 1px solid var(--color-black);
+  background: transparent;
+  margin-left: 15px;
+  vertical-align: middle;
+  cursor: pointer;
+  position: relative;
+}
+
+.btn-eye-arrow::before, .btn-eye-arrow::after {
+  content: '';
+  position: absolute;
+  top: -1px;
+  right: -10px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid var(--color-black);
+  z-index: -1;
+}
+
+.btn-eye-arrow::after {
+  right: -20px;
+}
+
+.icon-eye {
+  font-size: 22px;
+}
+.icon-arrow {
+  font-size: 22px;
+}
+
+/* --- Devices Card & Mockups --- */
+.devices-card {
+  background-color: #bbf3d6;
+  border-radius: 30px;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  min-height: 300px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+@media (min-width: 768px) {
+  .devices-card {
+    min-height: 500px;
+  }
+}
+
+/* Laptop Mockup */
+.laptop-mockup {
+  position: absolute;
+  bottom: 60px;
+  right: -100px;
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: scale(0.5);
+  transform-origin: bottom right;
+}
+
+@media (min-width: 768px) {
+  .laptop-mockup {
+    right: -20px;
+    transform: scale(1);
+  }
+}
+
+.laptop-screen {
+  width: 520px;
+  height: 330px;
+  background-color: #1a1a1a;
+  border: 8px solid #333;
+  border-radius: 20px 20px 0 0;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.laptop-camera {
+  position: absolute;
+  top: 6px;
+  width: 4px;
+  height: 4px;
+  background-color: #555;
+  border-radius: 50%;
+}
+
+.laptop-display {
+  width: 100%;
+  height: calc(100% - 20px);
+  background-color: #15181e; 
+  margin-top: 15px;
+  border-radius: 2px;
+}
+
+.laptop-logo {
+  position: absolute;
+  bottom: 2px;
+  font-size: 8px;
+  color: #666;
+  letter-spacing: 1px;
+}
+
+.laptop-base {
+  width: 600px;
+  height: 12px;
+  background: linear-gradient(to bottom, #888, #666);
+  border-radius: 0 0 10px 10px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.laptop-indent {
+  width: 100px;
+  height: 4px;
+  background-color: #555;
+  border-radius: 0 0 4px 4px;
+}
+
+/* Phone Mockup */
+.phone-mockup {
+  position: absolute;
+  bottom: 20px;
+  left: 10px;
+  width: 140px;
+  height: 280px;
+  background-color: #000;
+  border: 4px solid #888;
+  border-radius: 20px;
+  box-shadow: 10px 10px 30px rgba(0,0,0,0.2);
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+}
+
+@media (min-width: 768px) {
+  .phone-mockup {
+    left: 30px;
+    width: 180px;
+    height: 360px;
+    border-radius: 30px;
+  }
+}
+
+.phone-screen {
+  width: 100%;
+  height: 100%;
+  background-color: #050505;
+  border-radius: 26px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.phone-notch {
+  width: 50px;
+  height: 15px;
+  background-color: #000;
+  border-radius: 0 0 10px 10px;
+  position: absolute;
+  top: 0;
+}

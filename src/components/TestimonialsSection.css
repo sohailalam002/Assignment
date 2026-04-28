@@ -1,0 +1,215 @@
+.testimonials-section {
+  width: 100%;
+  position: relative;
+  border-radius: 40px;
+}
+
+/* --- Top Row --- */
+.testimonials-top {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .testimonials-top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.test-top-left h2 {
+  font-size: var(--fs-h2);
+  line-height: 1.1;
+  font-weight: 500;
+  color: var(--color-black);
+  letter-spacing: -0.02em;
+  padding-bottom: var(--space-m);
+}
+
+.test-top-right {
+  background-color: #f4f5f7;
+  padding: 40px 60px;
+  border-bottom-left-radius: 60px;
+  border-top-right-radius: 24px;
+}
+
+.test-top-right p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+  max-width: 400px;
+}
+
+/* --- Bottom Row --- */
+.testimonials-bottom {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+@media (min-width: 1024px) {
+  .testimonials-bottom {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* --- Image Blob --- */
+.test-bot-left {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+
+.blob-image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  height: 400px;
+  background-color: #e2e2e2;
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.blob-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+/* Creating the organic blob cutouts using white shapes */
+.cutout {
+  position: absolute;
+  background-color: var(--color-white);
+  z-index: 2;
+}
+
+.cutout-top-left {
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 80px;
+  border-bottom-right-radius: 60px;
+}
+
+.cutout-bottom-right {
+  bottom: 0;
+  right: 0;
+  width: 100px;
+  height: 80px;
+  border-top-left-radius: 60px;
+}
+
+.image-overlay-text {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  z-index: 3;
+}
+
+.image-overlay-text h4 {
+  color: #00ff6a; /* Bright neon green */
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.image-overlay-text p {
+  color: #00ff6a;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* --- Green Testimonial Bubble --- */
+.test-bot-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.green-bubble-wrapper {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.bubble-tab {
+  background-color: #00ff6a; /* Bright green */
+  width: 250px;
+  height: 60px;
+  border-radius: 30px 30px 0 0;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.bubble-body {
+  background-color: #00ff6a;
+  border-radius: 0 40px 40px 40px;
+  padding: 40px;
+  margin-top: -1px; /* seamless connection */
+}
+
+.client-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--color-black);
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.quote-icon-circle {
+  width: 20px;
+  height: 20px;
+  background-color: var(--color-black);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.testimonial-text {
+  font-size: 24px;
+  line-height: 1.4;
+  color: var(--color-black);
+  font-weight: 400;
+}
+
+/* --- Testimonial Footer --- */
+.testimonial-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}
+
+.pagination {
+  border: 1px solid #ccc;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-see-more {
+  background-color: #111;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: transform 0.2s;
+}
+
+.btn-see-more:hover {
+  transform: translateY(-2px);
+}
